@@ -19,7 +19,7 @@ include/ - Cabeçalhos (.h)
 
 MÓDULOS:
 - main.c     - Menu principal
-- livro.c    - Operações com livros
+- livros.c    - Operações com livros
 - vetor.c    - Vetor dinâmico
-- arquivo.c  - Persistência
+- arquivos.c  - Persistência
 - utils.c    - Funções auxiliares

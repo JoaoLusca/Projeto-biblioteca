@@ -1,0 +1,29 @@
+INSTRUÇÕES DE COMPILAÇÃO E EXECUÇÃO
+====================================
+
+1. EXTRAIR:
+   Extraia todo o conteúdo do ZIP em uma pasta.
+
+2. COMPILAR:
+   Abra o terminal (PowerShell no Windows, Terminal no Linux/Mac)
+   Navegue até a pasta extraída e execute:
+   
+   Windows: make
+   Linux/Mac: make
+
+3. EXECUTAR:
+   Windows: .\biblioteca.exe
+   Linux/Mac: ./biblioteca
+
+4. TESTES:
+   O arquivo 'livros.txt' contém 5 livros de exemplo.
+   O programa tentará carregá-los automaticamente.
+
+5. FUNCIONALIDADES TESTADAS:
+   - Cadastro de livros ✓
+   - Busca por título/autor/categoria ✓
+   - Remoção por ID ✓
+   - Ordenação por título/ano ✓
+   - Salvamento em texto e binário ✓
+   - Relatórios ✓
+   - Exportação CSV (bônus) ✓

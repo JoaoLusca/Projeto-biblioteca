@@ -1,0 +1,6 @@
+1;It a coisa;Stephen King;1998;Terror
+101;A Programacao em C;Dennis Ritchie;1978;Programacao
+103;Cem Anos de Solidao;Gabriel Garcia Marquez;1967;Ficcao
+104;Codigo Limpo;Robert C. Martin;2008;Desenvolvimento
+102;O Senhor dos Aneis;J.R.R. Tolkien;1954;Fantasia
+
